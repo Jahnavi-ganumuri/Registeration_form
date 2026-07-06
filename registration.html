@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Hackathon Registration Form</title>
+
+<style>
+
+body{
+    font-family: Arial, sans-serif;
+    background-color:#e8f5ff;
+}
+
+.container{
+    width:500px;
+    margin:30px auto;
+    background-color:white;
+    padding:20px;
+    border-radius:10px;
+    box-shadow:0px 0px 10px gray;
+}
+
+h1{
+    text-align:center;
+    color:#0066cc;
+}
+
+label{
+    font-weight:bold;
+}
+
+input,select,textarea{
+    width:100%;
+    padding:8px;
+    margin-top:5px;
+    margin-bottom:15px;
+    border:1px solid gray;
+    border-radius:5px;
+    box-sizing:border-box;
+}
+
+.gender input,
+.terms input{
+    width:auto;
+}
+
+button{
+    width:100%;
+    padding:10px;
+    background-color:#0066cc;
+    color:white;
+    border:none;
+    border-radius:5px;
+    font-size:16px;
+    cursor:pointer;
+}
+
+button:hover{
+    background-color:#004d99;
+}
+
+.reset{
+    background-color:red;
+    margin-top:10px;
+}
+
+.reset:hover{
+    background-color:darkred;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<div class="container">
+
+<h1>Hackathon Registration</h1>
+
+<form>
+
+<label>1. Full Name</label>
+<input type="text">
+
+<label>2. Email</label>
+<input type="email">
+
+<label>3. Phone Number</label>
+<input type="tel">
+
+<label>4. Date of Birth</label>
+<input type="date">
+
+<label>5. College Name</label>
+<input type="text">
+
+<label>6. University</label>
+<input type="text">
+
+<label>7. Branch</label>
+<input type="text">
+
+<label>8. Year of Study</label>
+<select>
+<option>Select</option>
+<option>1st Year</option>
+<option>2nd Year</option>
+<option>3rd Year</option>
+<option>4th Year</option>
+</select>
+
+<label>9. Roll Number</label>
+<input type="text">
+
+<label>10. Team Name</label>
+<input type="text">
+
+<label>11. Team Leader Name</label>
+<input type="text">
+
+<label>12. Team Size</label>
+<input type="number">
+
+<label>13. Programming Language</label>
+<input type="text">
+
+<label>14. Skill Level</label>
+<select>
+<option>Beginner</option>
+<option>Intermediate</option>
+<option>Advanced</option>
+</select>
+
+<label>15. GitHub Profile</label>
+<input type="url">
+
+<label>16. LinkedIn Profile</label>
+<input type="url">
+
+<label>17. Project Title</label>
+<input type="text">
+
+<label>18. Project Description</label>
+<textarea rows="4"></textarea>
+
+<label>19. Gender</label>
+
+<div class="gender">
+<input type="radio" name="gender"> Male
+<input type="radio" name="gender"> Female
+<input type="radio" name="gender"> Other
+</div>
+
+<br>
+
+<label>20. Agree to Terms and Conditions</label>
+
+<div class="terms">
+<input type="checkbox"> I Agree
+</div>
+
+<br>
+
+<button type="submit">Register</button>
+
+<button type="reset" class="reset">Reset</button>
+
+</form>
+
+</div>
+
+</body>
+</html>
